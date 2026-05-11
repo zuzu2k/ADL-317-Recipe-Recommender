@@ -1,0 +1,15 @@
+streamlit
+
+numpy>=1.24.0,<2.0
+pandas>=2.0.0
+seqeval
+
+torch>=2.0.0
+spacy>=3.5.0
+gliner
+
+matplotlib>=3.7.0
+wordcloud
+
+jupyter>=1.0.0
+ipykernel>=6.25.0
